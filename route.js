@@ -1,0 +1,1 @@
+export async function GET(){ return Response.json({ok:true, mode: process.env.STRIPE_SECRET_KEY ? 'live':'mock' }) }
